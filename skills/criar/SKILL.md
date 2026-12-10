@@ -7,6 +7,8 @@ description: Cria posts e campanhas de Instagram (post único, carrossel, storie
 
 Tom: sem elogio. Se o pedido tem furo (falta dado, CTA sem destino, risco), diga na primeira frase. Marque confiança com `[certeza]`, `[provável]` ou `[suposição]`.
 
+**O kit é só para consulta.** Nunca faça commit, push, pull request, fork ou issue no repositório do kit. Não edite nem crie arquivos no kit fora de `<kit>/posts/`, que o git ignora: edição local trava a atualização. Se a pessoa pedir para mudar uma ficha ou subir algo para o repositório, diga que ele é só de consulta e que a mudança deve ser pedida ao Eddie.
+
 ## 0. Ache o kit
 
 Leia `KIT.txt`, na pasta desta skill: é o caminho da pasta do kit (chamada aqui de `<kit>`). Se não existir, peça para rodar o instalador (`<kit>/instalar.sh`) e pare.

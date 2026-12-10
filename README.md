@@ -4,6 +4,8 @@ Kit da equipe de social media do Grupo Facial para criar posts, carrosséis e st
 
 A referência de estilo são os posts que a equipe já publica (pasta **Conteúdos Instagram > Design pronto**, no drive compartilhado FA 004). Os design systems das marcas entram com cores, degradês, logo e regras de contraste.
 
+> **Este repositório é só para consulta.** Ninguém sobe nada aqui: post, foto, fonte, ficha nova ou ajuste. Nada de commit, push, pull request, fork ou issue, nem pelo Claude. Também não edite os arquivos do kit no seu computador, porque isso trava a atualização. Os seus posts ficam na pasta `posts/` do kit, que o git ignora. Precisa mudar uma ficha ou incluir um perfil? Peça ao Eddie.
+
 ## O que tem aqui
 
 | Pasta | O que é |
@@ -138,6 +140,7 @@ Para Reels e vídeo existe outro conjunto de skills; peça ao Eddie se for usar.
 
 ## Para quem mantém o kit
 
+- Só o Eddie altera o repositório. A equipe só lê (ver o aviso no topo).
 - As fichas são Markdown: edite, faça commit e avise a equipe para atualizar.
 - As versões das skills de terceiros estão fixas no `instalar.sh`. Para subir uma versão, troque o commit e teste antes.
 - **O repositório é público.** Não coloque foto de paciente ou aluna, print de conversa, preço, dado interno nem fonte paga além da Silka.
