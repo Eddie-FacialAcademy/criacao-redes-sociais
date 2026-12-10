@@ -1,0 +1,22 @@
+# Vocabulário do domínio que o VERO não traz. Uma palavra por linha, com a fonte depois do #.
+# Só entra palavra conferida: palavra errada aqui some da varredura em todos os livros.
+# Termo que só um livro usa vai para o vocabulário do livro (_revisao/vocabulario-aprovado.txt).
+
+# Lacunas do VERO em vocabulário geral (Acordo de 1990, Base X: averiguar e apaziguar têm dois paradigmas)
+averigue  # Acordo de 1990, Base X
+averigues  # Acordo de 1990, Base X
+averiguem  # Acordo de 1990, Base X
+apazigue  # Acordo de 1990, Base X
+apazigues  # Acordo de 1990, Base X
+apaziguem  # Acordo de 1990, Base X
+
+# Estética médica (formação conferida pela regra de hífen da Base XVI; termo técnico confirmado pela autora)
+platisma  # Terminologia Anatômica (músculo platisma)
+infraorbital  # Terminologia Anatômica (forame infraorbital); infra + vogal diferente, junto
+microagulhamento  # micro + vogal diferente, junto (Base XVI)
+bioestimulador  # bio + vogal diferente, junto (Base XVI)
+bioestimuladores  # bio + vogal diferente, junto (Base XVI)
+intra-hospitalar  # prefixo + h: hífen (Base XVI)
+reintervenção  # re- se aglutina sempre (Base XVI)
+reepitelização  # re- se aglutina mesmo diante de e (Base XVI)
+perioperatório  # peri + vogal diferente, junto (Base XVI)

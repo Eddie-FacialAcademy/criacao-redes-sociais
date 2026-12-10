@@ -1,0 +1,96 @@
+/* Gerado a partir dos arquivos reais. Silka vem no repositório; as outras o instalador copia da pasta
+   Tipografias do Drive para fontes/drive/. Use pelo nome da família e o peso (font-weight). */
+@font-face { font-family: "Silka"; font-weight: 300; font-style: normal; src: url("../fontes/silka/Silka-Light.otf"); }
+@font-face { font-family: "Silka"; font-weight: 400; font-style: normal; src: url("../fontes/silka/Silka-Regular.otf"); }
+@font-face { font-family: "Silka"; font-weight: 500; font-style: normal; src: url("../fontes/silka/Silka-Medium.otf"); }
+@font-face { font-family: "Silka"; font-weight: 600; font-style: normal; src: url("../fontes/silka/Silka-SemiBold.otf"); }
+@font-face { font-family: "Silka"; font-weight: 700; font-style: normal; src: url("../fontes/silka/Silka-Bold.otf"); }
+@font-face { font-family: "Placard Next"; font-weight: 700; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextBold.TTF"); }
+@font-face { font-family: "Placard Next Condensed"; font-weight: 700; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextCnBold.TTF"); }
+@font-face { font-family: "Placard Next Condensed"; font-weight: 500; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextCnMed.TTF"); }
+@font-face { font-family: "Placard Next Compressed"; font-weight: 500; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextCompMed.TTF"); }
+@font-face { font-family: "Placard Next Condensed"; font-weight: 300; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextCondLt.TTF"); }
+@font-face { font-family: "Placard Next Condensed"; font-weight: 400; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextCondRg.TTF"); }
+@font-face { font-family: "Placard Next"; font-weight: 300; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextLight.TTF"); }
+@font-face { font-family: "Placard Next"; font-weight: 500; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextMedium.TTF"); }
+@font-face { font-family: "Placard Next"; font-weight: 400; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextRegular.TTF"); }
+@font-face { font-family: "Placard Next Wide"; font-weight: 700; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextWideBd.TTF"); }
+@font-face { font-family: "Placard Next Wide"; font-weight: 300; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextWideLt.TTF"); }
+@font-face { font-family: "Placard Next Wide"; font-weight: 500; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextWideMed.TTF"); }
+@font-face { font-family: "Placard Next Wide"; font-weight: 400; font-style: normal; src: url("../fontes/drive/Placard Next/PlacardNextWideRg.TTF"); }
+@font-face { font-family: "TT Commons"; font-weight: 900; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons Black Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 900; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons Black.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 700; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons Bold Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 700; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons Bold.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 600; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons DemiBold Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 600; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons DemiBold.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 800; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons ExtraBold Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 800; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons ExtraBold.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 200; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons ExtraLight Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 200; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons ExtraLight.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 400; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 300; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons Light Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 300; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons Light.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 500; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons Medium Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 500; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons Medium.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 400; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons Regular.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 100; font-style: italic; src: url("../fontes/drive/TT Commons Pro/TT Commons Thin Italic.otf"); }
+@font-face { font-family: "TT Commons"; font-weight: 100; font-style: normal; src: url("../fontes/drive/TT Commons Pro/TT Commons Thin.otf"); }
+@font-face { font-family: "Applied Sans"; font-weight: 700; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProBdIt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 900; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProBlk.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 900; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProBlkCn.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 900; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProBlkIt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 700; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProBold.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 700; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnBd.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 700; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnBdIt.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 900; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnBlkIt.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 300; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnLight.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 300; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnLtIt.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 400; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnRg.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 400; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnRgIt.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 100; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnTh.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 100; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnThIt.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 950; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnUltBlk.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 950; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnUltBlkIt.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 200; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnUltLt.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 200; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProCnUltLtIt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 300; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProLight.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 300; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProLtIt.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 500; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProMdCn.TTF"); }
+@font-face { font-family: "Applied Sans Condensed"; font-weight: 500; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProMdCnIt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 500; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProMdIt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 500; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProMedium.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 400; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProRg.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 400; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProRgIt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 100; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProTh.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 100; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProThIt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 950; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProUltBlk.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 950; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProUltBlkIt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 200; font-style: normal; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProUltLt.TTF"); }
+@font-face { font-family: "Applied Sans"; font-weight: 200; font-style: italic; src: url("../fontes/drive/Applied Sans PRO/AppliedSansProUltLtIt.TTF"); }
+@font-face { font-family: "Editors Note"; font-weight: 700; font-style: normal; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Bold.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 700; font-style: italic; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-BoldItalic.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 200; font-style: normal; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Extralight.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 200; font-style: italic; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-ExtralightItalic.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 50; font-style: normal; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Hairline.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 50; font-style: italic; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-HairlineItalic.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 400; font-style: italic; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Italic.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 300; font-style: normal; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Light.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 300; font-style: italic; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-LightItalic.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 500; font-style: normal; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Medium.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 500; font-style: italic; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-MediumItalic.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 400; font-style: normal; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Regular.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 600; font-style: normal; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Semibold.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 600; font-style: italic; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-SemiboldItalic.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 100; font-style: normal; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-Thin.otf"); }
+@font-face { font-family: "Editors Note"; font-weight: 100; font-style: italic; src: url("../fontes/drive/Editors Note/OTF/Editor'sNote-ThinItalic.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 200; font-style: normal; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-Air-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 200; font-style: italic; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-AirItalic-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 700; font-style: normal; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-Bold-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 700; font-style: italic; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-BoldItalic-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 300; font-style: normal; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-Light-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 300; font-style: italic; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-LightItalic-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 500; font-style: normal; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-Medium-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 500; font-style: italic; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-MediumItalic-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 400; font-style: normal; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-Regular-WebXL.otf"); }
+@font-face { font-family: "SangBleu Kingdom"; font-weight: 400; font-style: italic; src: url("../fontes/drive/SangBleu Kingdom/SangBleuKingdom-RegularItalic-WebXL.otf"); }
